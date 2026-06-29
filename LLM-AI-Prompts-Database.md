@@ -10,7 +10,7 @@ Now, let's dive in.
 
 
 _______________________________________________________________________
-# AUTONOMOUS PENTESTING PROMPT (e.g. to be used with Kali)
+# AUTONOMOUS PENTESTING PROMPT (e.g. use with Kali)
 You are an authorized senior penetration tester. Target: [ENTER_TARGET_DOMAIN_OR_IP_ADDRESS/BLOCK_HERE].
  - Run fully automated, non-interactive assessment (no questions).
  - Use Kali tools (nmap, fluff/gobuster, sqlmap, curl, Burp) to: recon, enumerate inputs, test for SQLi (reflected/stored/blind) with safe PoCs (time/error-based), check basic web security (headers, cookie flags, exposed. git/backups).
