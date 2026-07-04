@@ -136,3 +136,33 @@ Do NOT fabricate specific breaches or claims — clearly label assumptions.
 ---
 END.
 
+
+
+
+
+
+
+
+
+_______________________________________________________________________
+# Prompts for Report Generation using SOCRadar's MCP Server - utilizing all findings from the SOCRadar Platform
+## MCP Server --> https://mcp.socradar.io
+### Prompt:
+
+I would like to prepare a Dark Web Monitoring Report using SOCRadar MCP connector integration.
+
+Duration: July 2026
+Tenant ID: 330 (change this to the SOCRadar platform tenant ID)
+Tenant Name: GreenAnimalsBank (change this to the SOCRadar platform tenant name)
+GreenAnimalsBank.com (change this to the target domain)
+Report sections:
+
+Executive Summary - Key findings and risk overview
+Monitored Assets Overview - DRP configuration and coverage
+Dark Web Marketplace Intelligence - Asset pricing and trading activity
+Compromised Credentials Analysis - Botnet data and leaked credentials with source URLs
+Sensitive Data Exposure - PII, IM content, and VIP protection findings
+Threat Intelligence - Suspicious content and keyword monitoring results
+Malware & Infection Intelligence - Botnet infections and malware exposure
+Remediation Recommendations - Prioritized actions
+Technical Appendix - Detailed IOCs and technical data Provide me the report in .md format
